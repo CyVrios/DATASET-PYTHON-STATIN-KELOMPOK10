@@ -1,0 +1,311 @@
+
+======================================================================
+A. DATA CLEANSING
+======================================================================
+Ukuran mentah (baris, kolom): (8500, 18)
+Sel teks yang dirapikan (spasi): 0
+[Duplikat baris identik] sebelum=8500 sesudah=8500 dihapus=0 
+[Duplikat user_id] sebelum=8500 sesudah=8500 dihapus=0 
+Nilai tidak logis blue_light_filter_active: 0
+Missing value per kolom:
+user_id                     0
+age                         0
+gender                      0
+occupation_type             0
+chronotype                  0
+bedtime_phone_minutes       0
+primary_bedtime_app         0
+screen_brightness_pct       0
+blue_light_filter_active    0
+caffeine_post_5pm_mg        0
+physical_activity_min       0
+sleep_latency_min           0
+total_sleep_hours           0
+deep_sleep_pct              0
+rem_sleep_pct               0
+morning_alarm_snoozes       0
+next_day_fatigue_score      0
+sleep_debt_category         0
+[Hapus kategorik/ID kosong] sebelum=8500 sesudah=8500 dihapus=0 
+Kolom tanggal: tidak ada pada skema, standarisasi tanggal tidak diperlukan.
+
+Outlier IQR (hanya ditandai, tidak dihapus):
+  age: 0
+  bedtime_phone_minutes: 237
+  screen_brightness_pct: 0
+  caffeine_post_5pm_mg: 483
+  physical_activity_min: 40
+  sleep_latency_min: 247
+  total_sleep_hours: 0
+  deep_sleep_pct: 50
+  rem_sleep_pct: 76
+  morning_alarm_snoozes: 0
+  next_day_fatigue_score: 0
+Label gender: ['Female', 'Male', 'Non-Binary']
+Label occupation_type: ['Corporate 9-to-5', 'Freelance / Creative', 'Healthcare / Shift Worker', 'Remote Tech', 'Student']
+Label chronotype: ['Intermediate', 'Morning Lark', 'Night Owl']
+Label primary_bedtime_app: ['Instagram / Reddit', 'Messaging / Chat', 'News / Reading', 'Streaming (Netflix/Hulu)', 'TikTok / Reels', 'YouTube']
+Label blue_light_filter_active: [0.0, 1.0]
+Label sleep_debt_category: ['Mild Deficit', 'Moderate Debt', 'Optimal Recovery', 'Severe Sleep Debt']
+Ukuran bersih: (8500, 18)
+
+======================================================================
+4.1 UJI NORMALITAS (populasi bersih)
+======================================================================
+              variabel       AD   AD_p  Lilliefors_D  Lilliefors_p    skew    kurt   kesimpulan
+                   age 135.3160 0.0000        0.1003        0.0010  0.6842 -0.3473 Tidak normal
+ bedtime_phone_minutes 157.1452 0.0000        0.0935        0.0010  1.0309  0.8439 Tidak normal
+ screen_brightness_pct   3.5059 0.0000        0.0160        0.0010 -0.0069 -0.3895 Tidak normal
+  caffeine_post_5pm_mg 993.6564 0.0000        0.3212        0.0010  1.7827  2.9054 Tidak normal
+ physical_activity_min  15.5709 0.0000        0.0432        0.0010  0.2620 -0.3241 Tidak normal
+     sleep_latency_min 113.6337 0.0000        0.0759        0.0010  0.9728  1.0944 Tidak normal
+     total_sleep_hours  17.4590 0.0000        0.0348        0.0010 -0.1643 -0.5662 Tidak normal
+        deep_sleep_pct   6.2761 0.0000        0.0238        0.0010 -0.2613 -0.0544 Tidak normal
+         rem_sleep_pct   2.0752 0.0000        0.0206        0.0010 -0.1148  0.0669 Tidak normal
+ morning_alarm_snoozes 141.9528 0.0000        0.1395        0.0010  0.3425 -0.4156 Tidak normal
+next_day_fatigue_score 280.4101 0.0000        0.1490        0.0010  0.7462 -0.4790 Tidak normal
+
+======================================================================
+4.2 SAMPLING SLOVIN + STRATIFIED PROPORSIONAL (strata: chronotype)
+======================================================================
+N=8500; N*e^2=21.2500; N/(1+Ne^2)=382.0225; n=383
+               N_h     kuota  n_h
+chronotype                       
+Intermediate  3880  174.8282  175
+Morning Lark  2165   97.5524   97
+Night Owl     2455  110.6194  111
+Tersimpan: output/sampel_n383.csv
+
+======================================================================
+4.2 STATISTIKA DESKRIPTIF SAMPEL
+======================================================================
+              variabel   mean  median      modus     sd      var    min     max     Q1     Q2     Q3   skew   kurt
+                   age 34.493  31.000         30 11.400  129.952 18.000  65.000 26.000 31.000 42.000  0.787 -0.177
+ bedtime_phone_minutes 64.070  54.000     37, 40 39.144 1532.254  2.000 180.000 37.000 54.000 85.500  0.967  0.615
+ screen_brightness_pct 55.026  55.000 41, 63, 74 19.545  382.010 10.000 100.000 42.000 55.000 69.000 -0.123 -0.354
+  caffeine_post_5pm_mg 32.668   0.000          0 51.354 2637.201  0.000 250.000  0.000  0.000 54.500  1.947  3.821
+ physical_activity_min 35.433  36.000          0 19.924  396.958  0.000  87.000 21.000 36.000 50.000  0.010 -0.697
+     sleep_latency_min 42.359  39.300       31.8 17.924  321.267  7.700 101.700 29.650 39.300 51.400  0.892  0.612
+     total_sleep_hours  6.192   6.300        3.2  1.467    2.154  3.200   9.800  5.165  6.300  7.225 -0.225 -0.541
+        deep_sleep_pct 21.723  22.100 22.7, 23.3  3.181   10.120  8.100  28.000 19.600 22.100 23.900 -0.502  0.696
+         rem_sleep_pct 19.130  19.200       19.5  2.515    6.324  9.700  26.200 17.600 19.200 20.800 -0.165  0.532
+ morning_alarm_snoozes  2.877   3.000          3  1.767    3.124  0.000   7.000  2.000  3.000  4.000  0.382 -0.487
+next_day_fatigue_score  3.974   3.300          1  2.799    7.835  1.000  10.000  1.300  3.300  5.800  0.719 -0.572
+
+gender
+              f      %
+gender                
+Female      197  51.44
+Male        176  45.95
+Non-Binary   10   2.61
+
+occupation_type
+                             f      %
+occupation_type                      
+Remote Tech                121  31.59
+Corporate 9-to-5           113  29.50
+Student                     69  18.02
+Healthcare / Shift Worker   41  10.70
+Freelance / Creative        39  10.18
+
+chronotype
+                f      %
+chronotype              
+Intermediate  175  45.69
+Night Owl     111  28.98
+Morning Lark   97  25.33
+
+primary_bedtime_app
+                           f      %
+primary_bedtime_app                
+TikTok / Reels            91  23.76
+Instagram / Reddit        89  23.24
+YouTube                   88  22.98
+Streaming (Netflix/Hulu)  66  17.23
+Messaging / Chat          29   7.57
+News / Reading            20   5.22
+
+blue_light_filter_active
+                            f      %
+blue_light_filter_active            
+0                         204  53.26
+1                         179  46.74
+
+sleep_debt_category
+                       f      %
+sleep_debt_category            
+Moderate Debt        193  50.39
+Mild Deficit          91  23.76
+Optimal Recovery      60  15.67
+Severe Sleep Debt     39  10.18
+
+Data line graph (rataan kelelahan per rentang durasi):
+                           mean  count
+bedtime_phone_minutes                 
+(0, 30]                1.840278     72
+(30, 60]               2.926389    144
+(60, 90]               4.218182     88
+(90, 120]              6.123077     39
+(120, 180]             8.957500     40
+
+Korelasi dengan skor kelelahan (urut |r|):
+total_sleep_hours       -0.8895
+morning_alarm_snoozes    0.8826
+sleep_latency_min        0.7639
+bedtime_phone_minutes    0.7398
+deep_sleep_pct          -0.4527
+caffeine_post_5pm_mg     0.2371
+rem_sleep_pct           -0.0769
+screen_brightness_pct    0.0620
+physical_activity_min   -0.0428
+age                     -0.0261
+
+======================================================================
+RM1 UJI 1 PROPORSI  H0: p <= 0.5 ; H1: p > 0.5
+======================================================================
+x=263; n=383; p_hat=0.686684; SE0=0.025549; z=7.3070
+z_kritis=1.6449; p-value=1.36628e-13; TOLAK H0
+SE=0.023701; CI95% Wald=(0.6402, 0.7331)
+CI95% Wilson=(0.6386, 0.7311)
+Batas bawah satu sisi 95%=0.6477 (bandingkan dengan 0.5)
+Verifikasi binomial eksak p-value=1.05411e-13
+
+======================================================================
+RM2 UJI BEDA 2 RATAAN (Welch)  H0: mu_off = mu_on ; H1: mu_off != mu_on
+======================================================================
+OFF (1): n=204; mean=44.1520; sd=18.7461; var=351.4146
+ON (2): n=179; mean=40.3162; sd=16.7574; var=280.8097
+selisih=3.8358; SE=1.8142; t=2.1143; df=380.86; t_kritis=±1.9662
+p-value=0.035141; TOLAK H0
+CI95% selisih=(0.2686, 7.4029)
+Verifikasi scipy: t=2.1143; p=0.035141
+Cohen d=0.2150; Mann-Whitney p=0.0530104
+
+======================================================================
+RM3 ANOVA SATU ARAH: kelelahan antar chronotype
+======================================================================
+              count    mean     std     var
+chronotype                                 
+Intermediate    175  3.7743  2.6808  7.1866
+Morning Lark     97  2.5856  2.2299  4.9725
+Night Owl       111  5.5036  2.7163  7.3785
+grand mean=3.9744; SSB=453.6766; SSW=2539.4726; SST=2993.1492
+df=(2, 380); MSB=226.8383; MSW=6.6828; F=33.9435
+F_kritis=3.0195; p-value=2.73452e-14; TOLAK H0
+eta^2=0.1516
+Verifikasi scipy: F_onewayResult(statistic=np.float64(33.9434863783813), pvalue=np.float64(2.7345226014829303e-14))
+Levene: LeveneResult(statistic=np.float64(3.6797648534805196), pvalue=np.float64(0.026132252217139395))
+Shapiro residual: ShapiroResult(statistic=np.float64(0.9396730658583876), pvalue=np.float64(2.348797081171236e-11))
+Welch ANOVA: F=36.1035; p=2.3761e-14
+Kruskal-Wallis: KruskalResult(statistic=np.float64(68.50827634378652), pvalue=np.float64(1.3292810378382488e-15))
+      Multiple Comparison of Means - Tukey HSD, FWER=0.05       
+================================================================
+   group1       group2    meandiff p-adj   lower   upper  reject
+----------------------------------------------------------------
+Intermediate Morning Lark  -1.1887 0.0009 -1.9587 -0.4188   True
+Intermediate    Night Owl   1.7293    0.0  0.9913  2.4674   True
+Morning Lark    Night Owl    2.918    0.0  2.0726  3.7635   True
+----------------------------------------------------------------
+
+======================================================================
+RM4 CHI-SQUARE INDEPENDENSI: aplikasi x kategori sleep debt
+======================================================================
+--- Kategori asli ---
+Observasi:
+sleep_debt_category       Mild Deficit  Moderate Debt  Optimal Recovery  Severe Sleep Debt
+primary_bedtime_app                                                                       
+Instagram / Reddit                  26             41                13                  9
+Messaging / Chat                     5             17                 4                  3
+News / Reading                       3             13                 4                  0
+Streaming (Netflix/Hulu)            16             33                12                  5
+TikTok / Reels                      21             51                 9                 10
+YouTube                             20             38                18                 12
+Harapan:
+sleep_debt_category       Mild Deficit  Moderate Debt  Optimal Recovery  Severe Sleep Debt
+primary_bedtime_app                                                                       
+Instagram / Reddit              21.146         44.849            13.943              9.063
+Messaging / Chat                 6.890         14.614             4.543              2.953
+News / Reading                   4.752         10.078             3.133              2.037
+Streaming (Netflix/Hulu)        15.681         33.258            10.339              6.721
+TikTok / Reels                  21.621         45.856            14.256              9.266
+YouTube                         20.909         44.345            13.786              8.961
+Kontribusi (O-E)^2/E:
+sleep_debt_category       Mild Deficit  Moderate Debt  Optimal Recovery  Severe Sleep Debt
+primary_bedtime_app                                                                       
+Instagram / Reddit              1.1141         0.3303            0.0637             0.0004
+Messaging / Chat                0.5186         0.3897            0.0649             0.0007
+News / Reading                  0.6459         0.8470            0.2398             2.0366
+Streaming (Netflix/Hulu)        0.0065         0.0020            0.2667             0.4405
+TikTok / Reels                  0.0179         0.5769            1.9377             0.0581
+YouTube                         0.0395         0.9078            1.2882             1.0308
+chi2=12.8243; df=15; kritis=24.9958; p-value=0.615867; GAGAL TOLAK H0
+Cramer V=0.1056; sel E<5=20.8%; E minimum=2.037
+Syarat frekuensi harapan TIDAK terpenuhi: Severe digabung dengan Moderate.
+--- Kategori gabungan ---
+Observasi:
+sleep_debt_category       Mild Deficit  Moderate/Severe Debt  Optimal Recovery
+primary_bedtime_app                                                           
+Instagram / Reddit                  26                    50                13
+Messaging / Chat                     5                    20                 4
+News / Reading                       3                    13                 4
+Streaming (Netflix/Hulu)            16                    38                12
+TikTok / Reels                      21                    61                 9
+YouTube                             20                    50                18
+Harapan:
+sleep_debt_category       Mild Deficit  Moderate/Severe Debt  Optimal Recovery
+primary_bedtime_app                                                           
+Instagram / Reddit              21.146                53.911            13.943
+Messaging / Chat                 6.890                17.567             4.543
+News / Reading                   4.752                12.115             3.133
+Streaming (Netflix/Hulu)        15.681                39.979            10.339
+TikTok / Reels                  21.621                55.123            14.256
+YouTube                         20.909                53.305            13.786
+Kontribusi (O-E)^2/E:
+sleep_debt_category       Mild Deficit  Moderate/Severe Debt  Optimal Recovery
+primary_bedtime_app                                                           
+Instagram / Reddit              1.1141                0.2838            0.0637
+Messaging / Chat                0.5186                0.3371            0.0649
+News / Reading                  0.6459                0.0647            0.2398
+Streaming (Netflix/Hulu)        0.0065                0.0980            0.2667
+TikTok / Reels                  0.0179                0.6266            1.9377
+YouTube                         0.0395                0.2050            1.2882
+chi2=7.8186; df=10; kritis=18.3070; p-value=0.646547; GAGAL TOLAK H0
+Cramer V=0.1010; sel E<5=16.7%; E minimum=3.133
+
+======================================================================
+RM5 KORELASI & REGRESI: durasi ponsel (x) -> kelelahan (y)
+======================================================================
+n=383; xbar=64.0705; ybar=3.9744; Sxx=585321.0966; Syy=2993.1492; Sxy=30966.9909
+r=0.7398; t=21.4647; df=381; p-value=1.45044e-67; TOLAK H0
+CI95% r=(0.6909, 0.7821)
+y = 0.5847 + 0.052906 x ; R^2=0.5474; SE estimasi=1.8857
+CI95% b1=(0.048060, 0.057752)
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     next_day_fatigue_score   R-squared:                       0.547
+Model:                                OLS   Adj. R-squared:                  0.546
+Method:                     Least Squares   F-statistic:                     460.7
+Date:                    Tue, 29 Dec 2026   Prob (F-statistic):           1.45e-67
+Time:                            05:36:59   Log-Likelihood:                -785.39
+No. Observations:                     383   AIC:                             1575.
+Df Residuals:                         381   BIC:                             1583.
+Df Model:                               1                                         
+Covariance Type:                nonrobust                                         
+=========================================================================================
+                            coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                 0.5847      0.185      3.161      0.002       0.221       0.948
+bedtime_phone_minutes     0.0529      0.002     21.465      0.000       0.048       0.058
+==============================================================================
+Omnibus:                       12.623   Durbin-Watson:                   1.976
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               13.226
+Skew:                           0.455   Prob(JB):                      0.00134
+Kurtosis:                       3.020   Cond. No.                         144.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+Spearman: SignificanceResult(statistic=np.float64(0.6808101957233947), pvalue=np.float64(1.8176389129487889e-53))
+Shapiro residual: ShapiroResult(statistic=np.float64(0.9824808696630846), pvalue=np.float64(0.0001342235694442594))
+Korelasi durasi ponsel vs sleep_latency_min: r=0.8744; p=1.0869e-121
+Korelasi durasi ponsel vs total_sleep_hours: r=-0.5885; p=4.67802e-37

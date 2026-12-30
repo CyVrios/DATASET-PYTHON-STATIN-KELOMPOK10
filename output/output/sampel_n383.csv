@@ -1,0 +1,384 @@
+user_id,age,gender,occupation_type,chronotype,bedtime_phone_minutes,primary_bedtime_app,screen_brightness_pct,blue_light_filter_active,caffeine_post_5pm_mg,physical_activity_min,sleep_latency_min,total_sleep_hours,deep_sleep_pct,rem_sleep_pct,morning_alarm_snoozes,next_day_fatigue_score,sleep_debt_category
+USR-00018,33,Male,Corporate 9-to-5,Intermediate,15,YouTube,57,1,21,32,20.8,7.36,26.2,16.7,1,1.0,Mild Deficit
+USR-00033,20,Male,Corporate 9-to-5,Intermediate,52,YouTube,49,0,0,17,33.5,7.22,20.3,20.4,3,2.6,Mild Deficit
+USR-00037,27,Female,Corporate 9-to-5,Intermediate,48,Instagram / Reddit,76,1,62,61,36.5,6.23,22.9,17.1,3,2.7,Moderate Debt
+USR-00064,28,Male,Corporate 9-to-5,Intermediate,37,YouTube,58,0,220,53,39.3,6.37,19.0,15.8,1,3.5,Moderate Debt
+USR-00118,24,Female,Corporate 9-to-5,Morning Lark,2,YouTube,70,0,70,0,23.3,8.29,16.0,19.1,2,1.0,Optimal Recovery
+USR-00144,27,Female,Student,Intermediate,40,TikTok / Reels,30,0,0,23,34.3,6.17,22.7,18.7,1,4.0,Moderate Debt
+USR-00163,37,Female,Remote Tech,Night Owl,41,Messaging / Chat,74,0,0,43,34.6,6.1,23.4,21.8,2,2.3,Moderate Debt
+USR-00194,37,Female,Remote Tech,Intermediate,28,YouTube,67,0,0,16,32.5,7.26,27.8,16.1,2,1.4,Mild Deficit
+USR-00216,25,Male,Remote Tech,Night Owl,80,Instagram / Reddit,54,1,0,46,46.0,3.68,17.0,22.4,6,9.7,Severe Sleep Debt
+USR-00246,55,Female,Student,Intermediate,29,Streaming (Netflix/Hulu),42,1,0,43,18.1,7.23,24.0,18.6,1,1.0,Mild Deficit
+USR-00273,49,Male,Remote Tech,Morning Lark,101,Streaming (Netflix/Hulu),51,1,0,61,49.3,6.56,25.6,19.6,2,3.2,Moderate Debt
+USR-00311,30,Female,Remote Tech,Intermediate,83,Instagram / Reddit,69,1,208,82,61.3,5.38,18.9,14.8,5,7.5,Moderate Debt
+USR-00346,36,Male,Student,Night Owl,180,Instagram / Reddit,40,0,0,28,92.9,3.2,20.2,20.2,7,10.0,Severe Sleep Debt
+USR-00359,56,Male,Healthcare / Shift Worker,Night Owl,123,Streaming (Netflix/Hulu),52,0,160,47,58.5,3.2,19.7,19.2,6,10.0,Severe Sleep Debt
+USR-00378,18,Female,Remote Tech,Intermediate,40,YouTube,66,0,0,20,35.9,6.42,20.2,21.4,4,3.9,Moderate Debt
+USR-00385,41,Male,Remote Tech,Intermediate,21,Instagram / Reddit,74,0,0,19,17.4,8.28,21.7,16.7,1,1.0,Optimal Recovery
+USR-00399,42,Female,Corporate 9-to-5,Morning Lark,61,Streaming (Netflix/Hulu),59,1,0,2,48.4,7.75,22.7,22.0,2,2.1,Optimal Recovery
+USR-00407,29,Male,Corporate 9-to-5,Night Owl,52,TikTok / Reels,91,1,40,48,47.8,5.27,19.6,19.0,5,6.0,Moderate Debt
+USR-00410,21,Non-Binary,Remote Tech,Morning Lark,51,Messaging / Chat,68,0,0,0,32.3,7.89,20.7,21.3,1,1.0,Optimal Recovery
+USR-00411,27,Male,Corporate 9-to-5,Intermediate,13,TikTok / Reels,63,0,173,57,36.2,7.0,15.6,17.8,2,2.6,Mild Deficit
+USR-00440,20,Female,Freelance / Creative,Morning Lark,32,YouTube,74,0,47,47,25.8,8.47,18.3,21.0,0,1.0,Optimal Recovery
+USR-00441,20,Female,Remote Tech,Intermediate,6,YouTube,62,1,0,26,16.4,8.31,24.6,19.9,0,1.0,Optimal Recovery
+USR-00453,30,Female,Remote Tech,Morning Lark,40,YouTube,63,1,0,50,40.4,8.07,21.0,21.5,1,1.0,Optimal Recovery
+USR-00482,40,Male,Healthcare / Shift Worker,Intermediate,95,YouTube,47,0,156,53,60.3,3.95,23.0,17.0,7,9.9,Severe Sleep Debt
+USR-00514,49,Female,Remote Tech,Intermediate,180,Streaming (Netflix/Hulu),66,0,88,24,88.7,3.2,12.6,23.7,7,10.0,Severe Sleep Debt
+USR-00549,33,Male,Healthcare / Shift Worker,Morning Lark,72,Messaging / Chat,41,0,0,29,32.0,6.29,24.3,16.4,3,2.9,Moderate Debt
+USR-00551,33,Male,Remote Tech,Morning Lark,68,Instagram / Reddit,49,1,0,44,32.8,7.68,23.2,21.1,3,1.0,Mild Deficit
+USR-00636,31,Male,Remote Tech,Intermediate,28,YouTube,49,0,95,40,43.7,7.6,22.0,19.5,1,1.0,Mild Deficit
+USR-00643,24,Male,Corporate 9-to-5,Night Owl,134,YouTube,49,1,114,46,64.1,3.33,16.6,18.6,5,10.0,Severe Sleep Debt
+USR-00669,24,Female,Remote Tech,Intermediate,40,Instagram / Reddit,48,0,0,60,36.4,7.2,26.6,22.4,2,1.3,Mild Deficit
+USR-00682,26,Female,Student,Intermediate,46,Streaming (Netflix/Hulu),45,0,0,20,36.3,5.66,21.9,21.1,3,3.7,Moderate Debt
+USR-00691,27,Male,Corporate 9-to-5,Intermediate,30,Instagram / Reddit,47,0,0,50,27.7,6.79,25.8,22.5,2,2.0,Mild Deficit
+USR-00743,42,Male,Student,Morning Lark,91,Streaming (Netflix/Hulu),67,0,0,27,43.6,7.36,20.4,21.2,1,2.2,Mild Deficit
+USR-00744,32,Male,Healthcare / Shift Worker,Night Owl,63,YouTube,69,0,58,60,39.5,3.48,21.0,16.5,4,7.5,Moderate Debt
+USR-00755,22,Male,Corporate 9-to-5,Morning Lark,103,TikTok / Reels,43,0,104,56,71.4,7.36,19.9,16.9,3,3.1,Mild Deficit
+USR-00783,25,Male,Remote Tech,Intermediate,56,Streaming (Netflix/Hulu),33,1,20,51,38.8,6.68,24.2,17.7,2,1.6,Moderate Debt
+USR-00798,35,Male,Student,Morning Lark,70,Messaging / Chat,46,1,47,20,38.2,8.0,21.8,20.9,1,1.0,Optimal Recovery
+USR-00855,24,Female,Corporate 9-to-5,Night Owl,41,Streaming (Netflix/Hulu),76,0,0,21,30.4,5.53,21.6,20.2,3,4.0,Moderate Debt
+USR-00865,29,Female,Healthcare / Shift Worker,Intermediate,57,TikTok / Reels,49,1,86,52,47.8,5.46,23.7,17.6,5,5.3,Moderate Debt
+USR-00876,23,Female,Remote Tech,Intermediate,98,TikTok / Reels,52,0,133,32,73.6,4.85,17.6,17.7,4,6.1,Moderate Debt
+USR-00882,39,Female,Healthcare / Shift Worker,Night Owl,46,TikTok / Reels,55,1,0,62,48.2,4.58,25.5,17.7,5,5.7,Moderate Debt
+USR-00935,23,Female,Healthcare / Shift Worker,Night Owl,180,Messaging / Chat,62,0,0,4,88.4,3.2,15.9,21.3,5,10.0,Severe Sleep Debt
+USR-00952,38,Male,Remote Tech,Morning Lark,64,Instagram / Reddit,27,1,36,54,36.2,7.66,18.7,18.2,0,1.0,Mild Deficit
+USR-00976,26,Male,Corporate 9-to-5,Morning Lark,87,TikTok / Reels,27,1,74,37,52.2,6.82,20.0,19.6,4,4.6,Mild Deficit
+USR-00986,32,Male,Remote Tech,Intermediate,65,TikTok / Reels,46,1,108,46,52.4,6.51,22.0,15.1,3,4.9,Moderate Debt
+USR-01010,32,Female,Corporate 9-to-5,Intermediate,58,YouTube,100,0,93,10,47.3,6.78,20.9,18.3,3,3.2,Mild Deficit
+USR-01025,57,Female,Student,Morning Lark,44,Streaming (Netflix/Hulu),72,0,0,0,36.3,7.8,20.2,23.2,2,1.0,Optimal Recovery
+USR-01036,40,Female,Freelance / Creative,Morning Lark,46,Streaming (Netflix/Hulu),10,1,0,35,25.2,8.29,24.0,17.3,1,1.0,Optimal Recovery
+USR-01037,28,Male,Remote Tech,Intermediate,57,Instagram / Reddit,55,0,0,25,32.0,6.48,17.2,17.9,3,1.8,Moderate Debt
+USR-01048,18,Female,Corporate 9-to-5,Night Owl,49,TikTok / Reels,48,0,0,0,27.8,5.77,22.2,19.1,1,2.0,Moderate Debt
+USR-01052,33,Male,Healthcare / Shift Worker,Intermediate,37,YouTube,44,0,0,18,31.7,5.2,23.4,15.6,3,3.6,Moderate Debt
+USR-01065,30,Female,Remote Tech,Intermediate,108,Streaming (Netflix/Hulu),16,1,0,52,41.2,5.75,23.1,20.7,2,3.8,Moderate Debt
+USR-01122,58,Female,Freelance / Creative,Morning Lark,12,YouTube,70,0,0,51,23.3,8.95,22.8,20.0,0,1.0,Optimal Recovery
+USR-01141,46,Female,Corporate 9-to-5,Intermediate,60,YouTube,60,1,28,17,35.8,6.98,25.3,18.5,3,2.2,Mild Deficit
+USR-01168,33,Female,Remote Tech,Intermediate,40,Instagram / Reddit,41,0,0,47,32.8,6.19,19.1,18.2,2,2.9,Moderate Debt
+USR-01172,62,Male,Freelance / Creative,Morning Lark,55,Streaming (Netflix/Hulu),40,0,0,54,43.8,8.48,22.0,19.8,2,1.0,Optimal Recovery
+USR-01176,34,Male,Freelance / Creative,Morning Lark,45,Streaming (Netflix/Hulu),89,0,250,50,48.7,6.77,22.1,15.1,3,5.1,Mild Deficit
+USR-01184,55,Male,Corporate 9-to-5,Intermediate,45,TikTok / Reels,17,0,0,24,46.6,6.11,21.2,18.5,3,2.8,Moderate Debt
+USR-01197,61,Female,Student,Morning Lark,40,Instagram / Reddit,34,1,42,43,38.2,8.11,21.1,17.6,1,1.0,Optimal Recovery
+USR-01222,23,Female,Student,Night Owl,131,Messaging / Chat,42,0,0,71,77.0,3.35,24.8,25.8,5,8.8,Severe Sleep Debt
+USR-01226,37,Male,Remote Tech,Intermediate,56,TikTok / Reels,100,0,57,56,43.9,6.36,20.0,21.4,2,3.5,Moderate Debt
+USR-01242,43,Female,Remote Tech,Morning Lark,88,TikTok / Reels,13,1,27,37,47.2,6.93,22.7,16.4,2,1.6,Mild Deficit
+USR-01278,63,Non-Binary,Corporate 9-to-5,Night Owl,62,Streaming (Netflix/Hulu),38,1,0,15,31.0,4.94,22.8,18.8,4,5.6,Moderate Debt
+USR-01290,20,Female,Corporate 9-to-5,Intermediate,57,Instagram / Reddit,50,1,0,46,39.9,6.79,26.8,17.8,3,2.6,Mild Deficit
+USR-01318,41,Female,Freelance / Creative,Morning Lark,31,Messaging / Chat,27,1,86,32,27.9,7.55,20.0,17.3,1,1.0,Mild Deficit
+USR-01408,45,Female,Healthcare / Shift Worker,Intermediate,17,YouTube,38,0,74,53,32.2,5.09,19.6,14.3,5,6.1,Moderate Debt
+USR-01430,49,Male,Corporate 9-to-5,Night Owl,81,YouTube,41,1,52,34,44.0,4.79,17.0,20.0,5,7.3,Moderate Debt
+USR-01436,19,Female,Corporate 9-to-5,Night Owl,66,YouTube,67,1,0,32,31.2,5.52,23.3,18.4,2,2.7,Moderate Debt
+USR-01444,30,Male,Corporate 9-to-5,Night Owl,59,News / Reading,55,0,0,17,33.3,5.16,19.4,21.6,2,5.3,Moderate Debt
+USR-01454,35,Female,Corporate 9-to-5,Morning Lark,80,TikTok / Reels,41,0,57,39,57.9,6.33,19.1,14.2,3,4.2,Moderate Debt
+USR-01478,43,Male,Corporate 9-to-5,Night Owl,14,TikTok / Reels,70,0,0,50,23.9,6.6,23.3,18.8,2,1.0,Moderate Debt
+USR-01507,35,Female,Remote Tech,Night Owl,38,YouTube,57,1,0,71,27.7,5.83,27.2,19.5,3,2.5,Moderate Debt
+USR-01532,36,Non-Binary,Corporate 9-to-5,Morning Lark,85,YouTube,48,1,34,12,40.9,6.89,18.2,22.5,3,4.3,Mild Deficit
+USR-01626,39,Male,Student,Intermediate,88,News / Reading,30,0,0,38,33.4,5.94,19.5,18.9,3,4.1,Moderate Debt
+USR-01635,55,Female,Corporate 9-to-5,Morning Lark,144,TikTok / Reels,33,0,47,30,97.9,5.27,16.1,16.9,6,9.0,Severe Sleep Debt
+USR-01665,64,Male,Corporate 9-to-5,Night Owl,27,Instagram / Reddit,40,1,0,79,29.7,6.26,24.5,18.0,2,1.6,Moderate Debt
+USR-01675,44,Female,Corporate 9-to-5,Night Owl,51,Streaming (Netflix/Hulu),73,1,117,49,46.8,5.01,21.3,21.9,4,6.9,Moderate Debt
+USR-01711,23,Non-Binary,Healthcare / Shift Worker,Morning Lark,79,YouTube,68,1,69,39,42.0,5.53,16.8,18.0,4,6.0,Moderate Debt
+USR-01734,30,Female,Freelance / Creative,Morning Lark,98,TikTok / Reels,31,0,88,37,80.7,6.71,20.5,14.4,3,5.5,Moderate Debt
+USR-01738,24,Female,Corporate 9-to-5,Intermediate,122,Streaming (Netflix/Hulu),98,0,94,0,70.7,4.49,10.4,21.5,6,9.3,Severe Sleep Debt
+USR-01749,43,Non-Binary,Corporate 9-to-5,Intermediate,80,Instagram / Reddit,56,1,0,31,46.9,7.28,22.6,22.4,3,1.8,Mild Deficit
+USR-01750,22,Female,Student,Night Owl,96,TikTok / Reels,82,1,20,16,60.8,3.44,23.1,20.2,6,9.3,Severe Sleep Debt
+USR-01764,32,Male,Corporate 9-to-5,Intermediate,96,YouTube,32,0,28,67,44.1,6.15,21.2,18.1,3,3.5,Moderate Debt
+USR-01771,31,Female,Remote Tech,Morning Lark,138,Streaming (Netflix/Hulu),52,0,20,28,58.9,6.58,20.1,21.7,3,5.0,Moderate Debt
+USR-01778,30,Male,Student,Intermediate,80,Instagram / Reddit,25,1,0,23,51.6,6.53,22.0,21.8,3,3.0,Moderate Debt
+USR-01803,28,Female,Remote Tech,Night Owl,27,TikTok / Reels,63,1,20,18,29.0,7.11,21.6,18.4,1,1.6,Mild Deficit
+USR-01819,37,Male,Corporate 9-to-5,Intermediate,21,Instagram / Reddit,10,0,62,0,25.6,8.53,21.7,19.5,0,1.0,Optimal Recovery
+USR-01886,31,Female,Student,Morning Lark,30,Instagram / Reddit,65,0,66,67,38.9,7.35,24.3,16.5,2,1.1,Mild Deficit
+USR-01906,24,Female,Remote Tech,Night Owl,86,YouTube,52,1,0,30,43.4,4.85,21.5,21.2,3,5.5,Moderate Debt
+USR-01908,28,Male,Healthcare / Shift Worker,Intermediate,171,Instagram / Reddit,59,0,0,0,80.4,3.2,14.0,18.1,6,10.0,Severe Sleep Debt
+USR-01945,44,Female,Remote Tech,Intermediate,85,News / Reading,75,0,70,21,46.0,6.78,18.6,22.6,2,3.7,Mild Deficit
+USR-01974,33,Female,Student,Intermediate,70,Instagram / Reddit,33,1,0,23,38.7,7.73,22.4,18.6,2,1.5,Mild Deficit
+USR-02019,18,Male,Remote Tech,Morning Lark,42,YouTube,24,0,0,26,26.5,8.21,20.2,18.7,2,1.0,Optimal Recovery
+USR-02027,41,Male,Corporate 9-to-5,Intermediate,58,Streaming (Netflix/Hulu),73,0,0,37,35.1,7.2,22.5,14.3,2,1.9,Mild Deficit
+USR-02068,26,Female,Corporate 9-to-5,Intermediate,61,YouTube,55,0,164,0,44.1,6.63,16.1,14.8,4,5.6,Moderate Debt
+USR-02074,50,Female,Remote Tech,Intermediate,11,Messaging / Chat,46,1,29,46,15.9,7.31,23.6,21.8,1,1.0,Mild Deficit
+USR-02134,33,Female,Student,Intermediate,45,Streaming (Netflix/Hulu),88,0,0,60,34.6,6.82,23.6,19.8,2,2.8,Mild Deficit
+USR-02136,51,Male,Student,Night Owl,28,Messaging / Chat,78,0,241,63,41.0,6.31,22.6,13.7,3,4.5,Moderate Debt
+USR-02140,49,Female,Healthcare / Shift Worker,Night Owl,125,Streaming (Netflix/Hulu),36,0,0,38,51.2,3.2,25.6,21.7,6,8.0,Moderate Debt
+USR-02183,19,Female,Freelance / Creative,Intermediate,140,YouTube,67,1,0,38,63.5,3.69,24.2,20.3,5,9.6,Severe Sleep Debt
+USR-02243,35,Female,Remote Tech,Night Owl,180,TikTok / Reels,62,0,78,0,101.7,3.2,8.1,18.0,7,10.0,Severe Sleep Debt
+USR-02244,65,Male,Student,Night Owl,37,News / Reading,45,1,59,25,29.2,5.0,22.4,19.9,2,4.6,Moderate Debt
+USR-02254,46,Male,Remote Tech,Night Owl,15,YouTube,79,1,0,20,13.6,7.2,24.4,20.0,1,1.0,Mild Deficit
+USR-02257,33,Female,Healthcare / Shift Worker,Intermediate,23,TikTok / Reels,47,1,0,66,26.8,6.97,22.0,21.3,1,1.0,Mild Deficit
+USR-02265,36,Male,Freelance / Creative,Night Owl,42,YouTube,44,0,66,20,28.7,6.21,24.3,18.8,3,3.8,Moderate Debt
+USR-02286,26,Female,Student,Night Owl,48,TikTok / Reels,37,0,0,38,34.5,5.39,23.5,25.6,3,4.7,Moderate Debt
+USR-02287,60,Female,Student,Morning Lark,19,Streaming (Netflix/Hulu),53,1,0,36,14.9,9.75,23.2,24.5,0,1.0,Optimal Recovery
+USR-02306,29,Female,Remote Tech,Intermediate,105,TikTok / Reels,64,0,0,30,69.9,5.66,19.4,17.9,4,6.1,Moderate Debt
+USR-02347,39,Male,Corporate 9-to-5,Morning Lark,14,YouTube,21,0,0,20,11.6,8.93,26.5,18.2,0,1.0,Optimal Recovery
+USR-02364,32,Female,Student,Intermediate,63,YouTube,62,1,0,77,35.4,7.73,23.7,21.1,1,1.1,Mild Deficit
+USR-02367,22,Female,Freelance / Creative,Intermediate,13,YouTube,51,0,0,51,32.1,7.99,24.8,20.4,2,1.0,Optimal Recovery
+USR-02410,31,Female,Corporate 9-to-5,Night Owl,43,Streaming (Netflix/Hulu),65,1,0,19,37.8,4.92,22.5,19.3,4,5.6,Moderate Debt
+USR-02432,46,Female,Corporate 9-to-5,Morning Lark,76,Instagram / Reddit,85,1,0,41,46.7,6.73,21.4,18.8,3,3.4,Moderate Debt
+USR-02442,34,Male,Remote Tech,Intermediate,17,Instagram / Reddit,85,1,35,57,26.1,7.62,28.0,21.2,0,1.0,Mild Deficit
+USR-02500,29,Male,Student,Morning Lark,33,Instagram / Reddit,63,1,0,14,34.4,8.42,23.7,16.0,2,1.0,Optimal Recovery
+USR-02509,48,Male,Freelance / Creative,Intermediate,86,News / Reading,40,0,40,36,40.6,4.8,19.1,17.8,3,5.2,Moderate Debt
+USR-02513,31,Male,Freelance / Creative,Intermediate,93,Streaming (Netflix/Hulu),41,0,54,58,48.4,5.83,19.9,21.3,3,4.7,Moderate Debt
+USR-02539,42,Male,Corporate 9-to-5,Intermediate,74,YouTube,27,0,0,0,52.5,6.13,22.5,16.1,5,4.6,Moderate Debt
+USR-02542,43,Male,Remote Tech,Night Owl,37,Streaming (Netflix/Hulu),52,1,139,0,37.5,4.66,19.4,16.7,1,5.0,Moderate Debt
+USR-02561,44,Male,Remote Tech,Intermediate,124,TikTok / Reels,49,1,46,21,88.9,4.95,22.3,14.2,5,7.6,Moderate Debt
+USR-02569,45,Female,Corporate 9-to-5,Intermediate,93,TikTok / Reels,69,1,0,71,57.6,6.15,27.0,17.2,3,4.1,Moderate Debt
+USR-02571,29,Female,Remote Tech,Intermediate,24,TikTok / Reels,74,1,0,46,23.2,7.57,22.7,22.0,1,1.0,Mild Deficit
+USR-02572,53,Male,Freelance / Creative,Night Owl,53,YouTube,42,0,0,20,34.5,3.79,15.6,16.9,5,8.1,Moderate Debt
+USR-02574,32,Female,Remote Tech,Intermediate,31,Messaging / Chat,69,1,0,13,21.3,7.63,22.7,21.8,2,1.0,Mild Deficit
+USR-02603,42,Male,Remote Tech,Intermediate,90,Instagram / Reddit,56,0,0,32,53.2,6.53,26.6,25.6,4,4.2,Moderate Debt
+USR-02618,26,Male,Corporate 9-to-5,Night Owl,84,TikTok / Reels,37,0,31,49,54.3,5.24,23.8,19.5,4,6.0,Moderate Debt
+USR-02624,53,Male,Healthcare / Shift Worker,Intermediate,11,Instagram / Reddit,47,0,24,26,22.6,6.21,21.2,20.7,1,2.6,Moderate Debt
+USR-02634,23,Male,Remote Tech,Night Owl,44,Streaming (Netflix/Hulu),46,1,36,40,25.0,5.72,24.9,19.3,1,2.0,Moderate Debt
+USR-02649,30,Male,Remote Tech,Morning Lark,34,Messaging / Chat,75,1,113,41,36.9,8.47,17.6,14.8,0,1.0,Optimal Recovery
+USR-02660,38,Male,Remote Tech,Morning Lark,50,Messaging / Chat,17,1,0,49,20.8,8.23,21.0,15.8,1,1.0,Optimal Recovery
+USR-02671,38,Male,Healthcare / Shift Worker,Intermediate,83,YouTube,61,0,0,16,51.8,3.65,22.5,19.6,6,7.6,Moderate Debt
+USR-02705,43,Male,Freelance / Creative,Intermediate,97,TikTok / Reels,49,0,149,25,75.0,4.96,14.3,18.7,5,8.4,Moderate Debt
+USR-02712,33,Male,Corporate 9-to-5,Morning Lark,114,News / Reading,59,0,66,38,42.7,7.16,19.7,22.1,1,1.8,Mild Deficit
+USR-02715,18,Male,Remote Tech,Morning Lark,56,YouTube,94,1,0,14,30.6,8.5,26.8,20.8,1,1.0,Optimal Recovery
+USR-02748,22,Female,Student,Intermediate,53,Instagram / Reddit,66,1,122,46,41.6,6.82,22.4,16.1,2,1.0,Mild Deficit
+USR-02813,38,Female,Healthcare / Shift Worker,Intermediate,77,Messaging / Chat,92,0,20,35,51.1,4.57,17.3,22.7,4,5.6,Moderate Debt
+USR-02822,25,Male,Remote Tech,Night Owl,125,Streaming (Netflix/Hulu),42,1,38,9,48.1,3.2,19.9,18.4,5,10.0,Severe Sleep Debt
+USR-02898,26,Male,Student,Night Owl,31,TikTok / Reels,70,1,0,45,26.2,6.88,22.1,19.5,1,1.1,Mild Deficit
+USR-02909,27,Female,Healthcare / Shift Worker,Morning Lark,131,YouTube,50,0,61,51,65.3,4.19,20.4,20.1,4,8.3,Moderate Debt
+USR-02945,43,Female,Remote Tech,Night Owl,41,Messaging / Chat,42,1,0,0,19.6,6.2,28.0,24.8,3,1.9,Moderate Debt
+USR-02962,28,Female,Corporate 9-to-5,Intermediate,78,YouTube,75,1,21,56,49.0,5.81,20.7,19.8,4,5.3,Moderate Debt
+USR-02974,41,Female,Healthcare / Shift Worker,Night Owl,126,YouTube,41,0,0,26,55.6,3.2,24.1,17.1,7,9.9,Severe Sleep Debt
+USR-02976,18,Female,Healthcare / Shift Worker,Morning Lark,26,Instagram / Reddit,34,0,0,56,24.8,7.26,24.3,15.8,2,1.0,Mild Deficit
+USR-03024,28,Female,Student,Morning Lark,32,YouTube,78,0,0,31,17.7,7.84,24.0,19.2,0,1.0,Optimal Recovery
+USR-03035,26,Female,Corporate 9-to-5,Morning Lark,73,Streaming (Netflix/Hulu),67,0,46,64,40.3,8.26,20.8,21.3,1,1.4,Optimal Recovery
+USR-03051,24,Female,Corporate 9-to-5,Night Owl,45,Instagram / Reddit,70,1,84,37,31.8,5.21,19.1,15.2,2,3.7,Moderate Debt
+USR-03068,59,Female,Student,Intermediate,25,YouTube,43,0,27,72,19.3,7.94,23.9,18.3,1,1.0,Optimal Recovery
+USR-03078,21,Male,Remote Tech,Night Owl,26,Messaging / Chat,54,1,0,34,26.4,6.46,27.2,20.0,2,1.3,Moderate Debt
+USR-03083,24,Male,Corporate 9-to-5,Night Owl,9,Instagram / Reddit,52,1,40,63,25.0,5.38,25.6,19.2,5,4.5,Moderate Debt
+USR-03095,24,Male,Student,Intermediate,37,YouTube,36,0,0,39,31.8,7.99,22.7,20.2,1,1.0,Optimal Recovery
+USR-03104,30,Male,Corporate 9-to-5,Intermediate,48,Streaming (Netflix/Hulu),80,0,0,12,34.0,6.99,18.9,20.4,2,2.0,Mild Deficit
+USR-03114,21,Male,Student,Night Owl,173,Instagram / Reddit,72,1,69,37,98.0,3.2,16.2,19.7,7,10.0,Severe Sleep Debt
+USR-03137,42,Male,Corporate 9-to-5,Night Owl,80,Streaming (Netflix/Hulu),61,0,0,36,46.1,4.81,17.3,18.1,4,5.2,Moderate Debt
+USR-03142,54,Male,Corporate 9-to-5,Night Owl,100,Messaging / Chat,50,0,22,87,47.0,4.88,22.8,19.6,4,5.7,Moderate Debt
+USR-03242,30,Female,Healthcare / Shift Worker,Intermediate,52,YouTube,69,0,32,54,42.4,4.75,23.1,19.3,3,5.4,Moderate Debt
+USR-03289,52,Female,Remote Tech,Intermediate,54,Messaging / Chat,22,0,0,56,45.1,6.25,24.9,19.0,3,4.3,Moderate Debt
+USR-03338,42,Male,Corporate 9-to-5,Night Owl,24,TikTok / Reels,61,1,0,25,36.5,5.79,23.3,16.2,2,3.0,Moderate Debt
+USR-03347,26,Male,Remote Tech,Night Owl,43,Streaming (Netflix/Hulu),64,1,0,27,24.4,6.57,22.6,22.1,1,2.8,Moderate Debt
+USR-03350,25,Non-Binary,Remote Tech,Intermediate,112,News / Reading,63,1,49,27,43.2,4.48,17.5,21.8,4,7.6,Moderate Debt
+USR-03364,26,Male,Freelance / Creative,Intermediate,126,TikTok / Reels,38,0,0,53,82.4,4.43,20.8,21.6,5,8.9,Severe Sleep Debt
+USR-03403,65,Male,Freelance / Creative,Intermediate,25,Streaming (Netflix/Hulu),65,0,89,12,36.7,8.15,22.2,20.6,2,1.0,Optimal Recovery
+USR-03423,43,Female,Remote Tech,Intermediate,160,YouTube,72,1,0,0,78.4,5.44,17.7,23.4,5,8.0,Moderate Debt
+USR-03462,23,Male,Corporate 9-to-5,Night Owl,16,TikTok / Reels,45,1,0,23,20.9,5.65,19.6,21.6,4,2.5,Moderate Debt
+USR-03496,24,Female,Freelance / Creative,Intermediate,48,YouTube,59,0,0,43,31.8,7.66,24.0,24.0,2,1.6,Mild Deficit
+USR-03499,24,Male,Student,Morning Lark,29,YouTube,48,1,0,28,26.9,8.2,24.6,23.1,1,1.0,Optimal Recovery
+USR-03511,28,Male,Corporate 9-to-5,Night Owl,43,Instagram / Reddit,57,0,0,46,41.9,5.75,26.3,20.3,3,4.5,Moderate Debt
+USR-03547,20,Female,Healthcare / Shift Worker,Intermediate,106,Streaming (Netflix/Hulu),29,1,0,32,44.4,4.16,20.9,23.1,4,7.3,Moderate Debt
+USR-03551,45,Female,Remote Tech,Morning Lark,69,News / Reading,63,1,0,35,35.1,8.26,26.1,20.3,1,1.0,Optimal Recovery
+USR-03565,31,Male,Student,Intermediate,38,TikTok / Reels,79,0,0,13,29.1,7.27,22.3,17.3,3,2.4,Mild Deficit
+USR-03597,25,Female,Remote Tech,Night Owl,132,TikTok / Reels,56,1,49,21,82.2,3.21,19.0,15.9,7,10.0,Severe Sleep Debt
+USR-03624,50,Non-Binary,Student,Night Owl,168,Instagram / Reddit,45,0,0,17,86.2,3.2,18.3,16.8,6,10.0,Severe Sleep Debt
+USR-03668,23,Male,Remote Tech,Night Owl,83,Instagram / Reddit,75,0,0,20,53.7,5.01,21.5,18.8,5,5.8,Moderate Debt
+USR-03671,25,Female,Corporate 9-to-5,Intermediate,78,TikTok / Reels,66,1,0,55,48.2,5.97,18.0,19.7,2,4.6,Moderate Debt
+USR-03683,43,Male,Remote Tech,Intermediate,73,TikTok / Reels,12,1,0,66,41.9,6.25,24.2,17.0,2,2.9,Moderate Debt
+USR-03687,55,Male,Remote Tech,Intermediate,78,YouTube,63,1,63,42,48.8,5.93,23.9,17.9,3,4.0,Moderate Debt
+USR-03744,19,Male,Freelance / Creative,Intermediate,49,Messaging / Chat,38,0,0,53,34.2,6.75,23.0,18.3,3,2.0,Mild Deficit
+USR-03779,38,Male,Student,Intermediate,129,Streaming (Netflix/Hulu),80,1,0,43,52.9,5.43,24.7,18.5,5,6.5,Moderate Debt
+USR-03857,28,Male,Remote Tech,Morning Lark,66,YouTube,36,1,63,60,48.7,6.98,23.3,17.3,3,2.4,Mild Deficit
+USR-03877,23,Female,Freelance / Creative,Morning Lark,104,Instagram / Reddit,10,1,0,49,50.2,6.39,18.4,24.2,3,3.1,Moderate Debt
+USR-03883,59,Female,Student,Night Owl,17,TikTok / Reels,39,0,0,4,26.3,6.84,24.1,17.6,1,1.0,Mild Deficit
+USR-03940,30,Female,Student,Intermediate,54,YouTube,31,1,0,38,30.8,6.94,25.5,19.7,1,1.0,Mild Deficit
+USR-03970,29,Male,Remote Tech,Morning Lark,87,TikTok / Reels,81,0,39,0,70.2,6.08,16.6,21.3,2,6.6,Moderate Debt
+USR-04013,40,Female,Healthcare / Shift Worker,Night Owl,69,Streaming (Netflix/Hulu),28,1,0,65,30.2,3.2,27.8,25.4,4,5.7,Moderate Debt
+USR-04022,25,Male,Student,Intermediate,87,TikTok / Reels,42,0,0,65,51.8,6.46,27.2,20.9,2,2.8,Moderate Debt
+USR-04041,49,Female,Student,Intermediate,75,News / Reading,74,0,22,72,36.5,5.04,20.4,22.3,5,6.8,Moderate Debt
+USR-04082,25,Male,Healthcare / Shift Worker,Intermediate,56,TikTok / Reels,42,0,105,63,45.0,4.48,19.0,17.1,3,7.1,Moderate Debt
+USR-04137,41,Male,Freelance / Creative,Intermediate,59,Instagram / Reddit,50,1,20,55,45.8,6.68,26.4,22.4,3,3.1,Moderate Debt
+USR-04156,18,Female,Remote Tech,Morning Lark,33,TikTok / Reels,56,1,0,46,29.5,7.51,27.2,21.7,1,1.0,Mild Deficit
+USR-04160,35,Male,Corporate 9-to-5,Intermediate,78,Messaging / Chat,56,0,0,0,50.5,6.38,21.1,20.8,4,4.5,Moderate Debt
+USR-04172,63,Female,Remote Tech,Night Owl,27,Messaging / Chat,76,0,26,2,20.5,5.9,27.5,20.2,3,2.0,Moderate Debt
+USR-04191,42,Male,Corporate 9-to-5,Night Owl,48,Messaging / Chat,55,0,0,65,34.2,4.78,26.8,20.4,4,5.6,Moderate Debt
+USR-04192,50,Male,Remote Tech,Intermediate,42,Streaming (Netflix/Hulu),81,0,108,71,42.8,6.2,18.5,19.7,2,4.8,Moderate Debt
+USR-04193,32,Male,Remote Tech,Intermediate,38,Streaming (Netflix/Hulu),65,1,0,59,32.2,6.84,24.2,21.3,2,1.0,Mild Deficit
+USR-04204,59,Male,Remote Tech,Night Owl,56,News / Reading,92,0,127,40,46.7,4.48,13.0,21.2,4,7.1,Moderate Debt
+USR-04213,34,Male,Student,Night Owl,39,Instagram / Reddit,64,1,95,54,31.6,6.4,17.3,17.7,4,3.7,Moderate Debt
+USR-04220,25,Female,Healthcare / Shift Worker,Intermediate,33,News / Reading,61,0,0,53,18.6,6.19,22.8,20.0,1,1.8,Moderate Debt
+USR-04245,29,Male,Remote Tech,Night Owl,12,Instagram / Reddit,80,1,20,45,20.5,6.74,21.1,17.4,3,2.1,Moderate Debt
+USR-04251,29,Female,Healthcare / Shift Worker,Night Owl,24,TikTok / Reels,15,0,0,64,38.5,4.39,28.0,21.1,5,5.3,Moderate Debt
+USR-04259,28,Female,Remote Tech,Intermediate,24,TikTok / Reels,25,0,0,76,24.0,7.85,28.0,17.6,1,1.0,Optimal Recovery
+USR-04322,56,Male,Corporate 9-to-5,Intermediate,31,Streaming (Netflix/Hulu),32,0,0,30,20.7,7.41,21.7,20.6,3,2.1,Mild Deficit
+USR-04348,34,Male,Freelance / Creative,Morning Lark,28,Streaming (Netflix/Hulu),66,0,27,0,24.4,8.23,23.8,19.5,0,1.0,Optimal Recovery
+USR-04371,24,Male,Remote Tech,Night Owl,67,YouTube,71,0,0,68,33.3,4.95,19.3,17.6,1,4.9,Moderate Debt
+USR-04393,38,Female,Healthcare / Shift Worker,Intermediate,43,Messaging / Chat,67,1,0,0,29.4,5.4,24.9,21.6,4,4.6,Moderate Debt
+USR-04407,57,Male,Healthcare / Shift Worker,Morning Lark,44,Instagram / Reddit,65,0,53,15,56.8,6.86,14.9,19.9,3,3.9,Mild Deficit
+USR-04444,29,Male,Remote Tech,Night Owl,94,TikTok / Reels,46,0,31,38,61.7,3.2,16.7,17.0,6,9.3,Severe Sleep Debt
+USR-04466,29,Female,Freelance / Creative,Morning Lark,28,YouTube,60,1,59,42,31.6,7.5,19.3,23.6,1,1.7,Mild Deficit
+USR-04489,44,Female,Student,Intermediate,22,Streaming (Netflix/Hulu),66,0,55,61,31.0,6.38,22.1,16.9,3,3.1,Moderate Debt
+USR-04512,31,Male,Healthcare / Shift Worker,Night Owl,7,Instagram / Reddit,80,1,147,45,29.6,5.23,18.0,11.9,3,5.8,Moderate Debt
+USR-04543,24,Male,Healthcare / Shift Worker,Intermediate,65,Instagram / Reddit,34,1,0,38,30.6,6.47,22.3,17.5,1,1.7,Moderate Debt
+USR-04544,26,Male,Corporate 9-to-5,Intermediate,74,TikTok / Reels,22,0,153,30,59.8,7.17,18.0,14.4,3,3.3,Mild Deficit
+USR-04590,41,Female,Corporate 9-to-5,Morning Lark,54,Streaming (Netflix/Hulu),41,1,0,31,34.0,8.14,20.7,20.6,1,1.0,Optimal Recovery
+USR-04617,45,Female,Remote Tech,Morning Lark,113,Streaming (Netflix/Hulu),52,1,0,27,48.8,6.72,22.6,18.6,3,2.8,Moderate Debt
+USR-04630,33,Female,Freelance / Creative,Morning Lark,30,TikTok / Reels,60,1,0,66,26.5,9.8,27.5,19.5,0,1.0,Optimal Recovery
+USR-04640,45,Female,Corporate 9-to-5,Intermediate,41,Instagram / Reddit,56,0,0,40,29.5,7.44,21.2,16.9,0,1.0,Mild Deficit
+USR-04641,57,Male,Freelance / Creative,Night Owl,63,Instagram / Reddit,53,1,0,60,43.1,6.06,25.9,17.5,3,2.9,Moderate Debt
+USR-04653,31,Female,Student,Night Owl,82,Streaming (Netflix/Hulu),54,1,0,54,49.4,3.73,23.1,21.3,4,6.7,Moderate Debt
+USR-04684,27,Female,Corporate 9-to-5,Morning Lark,51,TikTok / Reels,41,0,117,67,44.5,6.89,23.1,14.1,2,2.0,Mild Deficit
+USR-04709,46,Female,Remote Tech,Morning Lark,163,Instagram / Reddit,48,0,0,52,74.8,7.14,18.9,20.8,4,5.6,Mild Deficit
+USR-04800,37,Female,Remote Tech,Intermediate,76,Instagram / Reddit,64,1,0,42,42.3,6.44,25.3,20.9,3,3.3,Moderate Debt
+USR-04801,22,Male,Remote Tech,Night Owl,25,TikTok / Reels,26,1,0,18,25.1,4.7,24.7,13.9,5,5.0,Moderate Debt
+USR-04804,24,Male,Healthcare / Shift Worker,Intermediate,7,Streaming (Netflix/Hulu),30,1,0,39,8.5,5.71,26.7,16.8,3,1.5,Moderate Debt
+USR-04811,23,Female,Corporate 9-to-5,Intermediate,42,Instagram / Reddit,75,0,0,11,25.7,6.18,17.8,19.8,3,2.2,Moderate Debt
+USR-04848,22,Female,Student,Intermediate,65,Messaging / Chat,74,0,0,63,41.5,6.3,18.5,21.0,3,3.7,Moderate Debt
+USR-04869,36,Male,Remote Tech,Night Owl,59,YouTube,31,0,60,18,49.0,3.95,19.5,12.9,5,9.4,Severe Sleep Debt
+USR-04883,45,Male,Freelance / Creative,Night Owl,67,TikTok / Reels,74,0,50,31,54.2,3.99,15.3,19.0,5,9.1,Severe Sleep Debt
+USR-04894,25,Male,Healthcare / Shift Worker,Intermediate,91,YouTube,75,0,20,15,57.1,4.16,17.9,13.6,6,10.0,Severe Sleep Debt
+USR-04906,23,Female,Student,Morning Lark,139,TikTok / Reels,51,1,23,33,77.0,4.71,23.7,20.2,6,7.5,Moderate Debt
+USR-04961,34,Non-Binary,Corporate 9-to-5,Intermediate,50,Streaming (Netflix/Hulu),10,0,0,34,23.9,7.79,24.8,20.4,2,1.0,Optimal Recovery
+USR-04991,61,Male,Student,Morning Lark,24,Streaming (Netflix/Hulu),100,1,0,31,31.8,7.06,23.8,24.1,0,1.0,Mild Deficit
+USR-05010,30,Male,Healthcare / Shift Worker,Intermediate,91,TikTok / Reels,72,0,0,63,59.9,4.21,24.8,18.4,5,8.7,Severe Sleep Debt
+USR-05015,24,Female,Remote Tech,Intermediate,125,YouTube,81,0,84,34,74.6,4.94,12.9,16.5,6,9.7,Severe Sleep Debt
+USR-05047,32,Male,Corporate 9-to-5,Intermediate,85,TikTok / Reels,36,0,45,50,69.8,6.27,22.1,18.7,4,5.8,Moderate Debt
+USR-05124,32,Male,Student,Morning Lark,85,TikTok / Reels,24,1,0,40,72.3,5.78,22.2,17.5,3,5.4,Moderate Debt
+USR-05160,25,Female,Student,Morning Lark,59,Instagram / Reddit,39,0,0,64,45.5,6.68,24.5,16.9,2,3.2,Moderate Debt
+USR-05172,35,Female,Remote Tech,Intermediate,68,TikTok / Reels,88,1,32,24,55.2,7.13,15.7,18.5,3,2.8,Mild Deficit
+USR-05181,29,Male,Freelance / Creative,Night Owl,2,Instagram / Reddit,42,0,0,25,23.8,5.7,23.2,21.9,4,3.3,Moderate Debt
+USR-05215,29,Female,Healthcare / Shift Worker,Intermediate,37,TikTok / Reels,47,1,0,32,34.0,5.57,24.3,15.2,2,2.0,Moderate Debt
+USR-05242,30,Female,Corporate 9-to-5,Night Owl,58,Messaging / Chat,81,0,20,36,38.1,6.42,23.3,16.8,1,2.3,Moderate Debt
+USR-05255,49,Female,Corporate 9-to-5,Intermediate,88,News / Reading,47,1,0,10,27.5,6.76,23.3,23.9,2,1.4,Mild Deficit
+USR-05267,26,Female,Student,Intermediate,48,Instagram / Reddit,72,0,40,39,40.5,7.02,18.2,18.8,2,2.5,Mild Deficit
+USR-05280,28,Male,Remote Tech,Intermediate,52,TikTok / Reels,83,1,65,16,40.4,5.88,21.1,15.2,2,4.5,Moderate Debt
+USR-05313,55,Female,Corporate 9-to-5,Morning Lark,59,YouTube,57,0,80,42,56.8,8.04,22.8,18.2,2,1.6,Optimal Recovery
+USR-05341,45,Female,Remote Tech,Night Owl,99,YouTube,91,1,0,55,57.2,4.84,23.9,20.1,4,6.8,Moderate Debt
+USR-05347,18,Male,Corporate 9-to-5,Intermediate,57,TikTok / Reels,76,0,0,22,52.9,6.02,23.5,19.4,2,2.9,Moderate Debt
+USR-05380,25,Male,Healthcare / Shift Worker,Night Owl,34,Instagram / Reddit,42,0,0,0,23.7,4.31,23.0,22.0,4,7.3,Moderate Debt
+USR-05397,21,Male,Healthcare / Shift Worker,Night Owl,15,YouTube,26,1,46,9,21.7,3.94,18.5,18.9,5,6.4,Moderate Debt
+USR-05409,27,Male,Corporate 9-to-5,Morning Lark,21,Instagram / Reddit,46,0,0,53,20.5,8.0,28.0,19.4,0,1.0,Optimal Recovery
+USR-05412,26,Female,Corporate 9-to-5,Intermediate,126,TikTok / Reels,20,0,0,80,68.6,4.11,27.3,19.3,6,6.9,Moderate Debt
+USR-05425,30,Male,Corporate 9-to-5,Night Owl,118,Streaming (Netflix/Hulu),46,0,85,0,61.3,3.88,18.0,19.2,5,7.5,Moderate Debt
+USR-05426,35,Female,Corporate 9-to-5,Intermediate,16,YouTube,85,1,23,37,19.7,6.82,24.6,22.6,0,1.0,Mild Deficit
+USR-05441,31,Female,Student,Night Owl,47,TikTok / Reels,29,0,0,55,32.1,5.67,23.4,15.2,3,4.3,Moderate Debt
+USR-05543,49,Male,Remote Tech,Night Owl,112,News / Reading,58,1,0,30,46.6,4.36,23.2,19.2,4,7.2,Moderate Debt
+USR-05581,19,Female,Remote Tech,Night Owl,44,YouTube,84,1,0,54,33.9,3.91,21.3,22.9,4,6.2,Moderate Debt
+USR-05586,19,Female,Student,Night Owl,78,Messaging / Chat,70,1,0,60,52.6,5.66,23.8,20.5,5,6.2,Moderate Debt
+USR-05614,25,Male,Corporate 9-to-5,Night Owl,87,News / Reading,50,1,57,49,55.6,5.83,22.5,23.4,3,5.1,Moderate Debt
+USR-05634,24,Female,Freelance / Creative,Night Owl,46,Instagram / Reddit,60,1,0,4,32.4,4.7,23.3,17.5,3,3.8,Moderate Debt
+USR-05671,48,Male,Freelance / Creative,Intermediate,20,YouTube,51,0,0,0,11.5,6.93,24.2,18.9,2,1.0,Mild Deficit
+USR-05697,31,Female,Corporate 9-to-5,Night Owl,35,TikTok / Reels,62,0,79,0,42.3,4.92,23.9,15.6,4,5.8,Moderate Debt
+USR-05728,21,Female,Corporate 9-to-5,Intermediate,85,TikTok / Reels,75,1,0,32,48.2,6.68,24.9,19.6,3,3.3,Moderate Debt
+USR-05749,63,Female,Remote Tech,Morning Lark,27,YouTube,53,1,20,33,22.1,7.85,24.1,18.2,1,1.0,Optimal Recovery
+USR-05752,45,Male,Freelance / Creative,Morning Lark,68,Instagram / Reddit,63,0,131,16,57.0,7.34,18.9,19.6,4,4.4,Mild Deficit
+USR-05756,29,Male,Student,Morning Lark,74,TikTok / Reels,49,1,77,18,50.6,7.22,22.6,20.9,3,2.7,Mild Deficit
+USR-05766,41,Female,Remote Tech,Night Owl,47,Instagram / Reddit,43,1,188,53,55.6,5.65,19.4,16.1,5,6.1,Moderate Debt
+USR-05783,36,Male,Corporate 9-to-5,Morning Lark,96,News / Reading,89,1,91,19,40.7,8.22,19.5,18.4,1,1.1,Optimal Recovery
+USR-05803,26,Female,Remote Tech,Intermediate,41,TikTok / Reels,14,1,0,51,34.1,6.49,25.8,19.3,1,1.3,Moderate Debt
+USR-05811,23,Female,Remote Tech,Night Owl,51,Streaming (Netflix/Hulu),63,0,198,13,43.7,5.6,20.4,14.8,5,6.2,Moderate Debt
+USR-05830,33,Female,Student,Morning Lark,31,YouTube,45,0,28,65,23.9,7.04,25.0,18.1,2,1.6,Mild Deficit
+USR-05879,31,Female,Student,Morning Lark,20,YouTube,74,0,0,31,17.0,8.7,26.8,20.4,0,1.0,Optimal Recovery
+USR-05895,31,Female,Student,Intermediate,86,Streaming (Netflix/Hulu),92,1,82,65,58.2,6.91,21.7,20.6,1,3.6,Mild Deficit
+USR-05913,40,Male,Healthcare / Shift Worker,Intermediate,90,Instagram / Reddit,65,0,58,48,61.0,4.97,18.9,17.2,5,7.3,Moderate Debt
+USR-05925,25,Female,Corporate 9-to-5,Intermediate,135,Instagram / Reddit,81,0,0,29,73.7,4.69,18.2,17.9,6,9.6,Severe Sleep Debt
+USR-05933,25,Female,Healthcare / Shift Worker,Morning Lark,180,Messaging / Chat,60,1,27,28,83.5,3.87,20.1,22.9,6,10.0,Severe Sleep Debt
+USR-05972,24,Non-Binary,Healthcare / Shift Worker,Intermediate,89,TikTok / Reels,78,0,0,22,53.9,4.89,17.2,19.7,5,6.5,Moderate Debt
+USR-05989,38,Female,Remote Tech,Night Owl,14,Messaging / Chat,52,1,0,24,19.2,6.22,22.7,21.2,0,1.5,Moderate Debt
+USR-06023,48,Male,Corporate 9-to-5,Night Owl,49,Instagram / Reddit,64,1,167,0,47.2,5.09,16.4,18.7,4,6.1,Moderate Debt
+USR-06066,44,Female,Corporate 9-to-5,Morning Lark,38,YouTube,29,0,120,65,30.5,9.01,23.4,20.7,0,1.0,Optimal Recovery
+USR-06075,27,Female,Remote Tech,Night Owl,19,Instagram / Reddit,75,1,0,65,16.1,6.09,20.6,20.1,3,2.9,Moderate Debt
+USR-06083,29,Female,Freelance / Creative,Intermediate,32,Instagram / Reddit,10,0,22,0,22.6,7.1,20.5,21.1,2,1.2,Mild Deficit
+USR-06103,27,Female,Student,Intermediate,27,YouTube,65,0,59,33,26.4,5.88,17.9,18.9,3,3.9,Moderate Debt
+USR-06110,57,Male,Remote Tech,Intermediate,82,TikTok / Reels,55,0,81,38,56.6,5.93,21.2,17.7,3,5.9,Moderate Debt
+USR-06136,21,Female,Remote Tech,Night Owl,64,Instagram / Reddit,66,0,51,50,42.7,5.29,22.2,16.1,2,3.4,Moderate Debt
+USR-06141,31,Male,Corporate 9-to-5,Night Owl,49,YouTube,67,0,154,22,41.3,4.73,21.2,19.6,5,7.4,Moderate Debt
+USR-06146,23,Female,Remote Tech,Morning Lark,22,TikTok / Reels,40,0,0,31,28.0,8.57,23.2,19.9,1,1.0,Optimal Recovery
+USR-06154,20,Male,Remote Tech,Night Owl,17,Instagram / Reddit,13,0,0,53,12.7,7.23,20.9,19.4,1,1.2,Mild Deficit
+USR-06177,34,Female,Student,Intermediate,103,TikTok / Reels,29,0,31,26,56.7,5.51,21.4,15.6,3,5.4,Moderate Debt
+USR-06180,27,Male,Remote Tech,Intermediate,180,Streaming (Netflix/Hulu),56,1,0,48,74.6,4.13,20.7,20.6,6,10.0,Severe Sleep Debt
+USR-06252,23,Female,Corporate 9-to-5,Intermediate,37,Messaging / Chat,48,1,0,12,22.2,7.1,24.7,19.2,1,1.0,Mild Deficit
+USR-06275,35,Male,Corporate 9-to-5,Night Owl,128,YouTube,73,1,149,51,72.1,3.2,20.7,15.8,7,10.0,Severe Sleep Debt
+USR-06277,26,Female,Corporate 9-to-5,Morning Lark,49,TikTok / Reels,49,0,0,30,28.8,9.4,25.6,17.7,1,1.0,Optimal Recovery
+USR-06314,26,Female,Corporate 9-to-5,Morning Lark,47,Instagram / Reddit,54,0,0,23,30.3,8.17,18.9,19.1,0,1.0,Optimal Recovery
+USR-06340,26,Female,Remote Tech,Intermediate,37,TikTok / Reels,39,0,0,46,24.7,7.14,24.4,17.0,1,1.0,Mild Deficit
+USR-06438,21,Male,Corporate 9-to-5,Night Owl,32,TikTok / Reels,75,0,20,12,28.6,5.78,19.7,16.0,1,3.2,Moderate Debt
+USR-06455,53,Male,Student,Intermediate,54,Streaming (Netflix/Hulu),60,0,250,37,59.2,7.1,17.0,10.6,2,4.8,Mild Deficit
+USR-06462,39,Male,Corporate 9-to-5,Night Owl,34,YouTube,63,0,0,39,38.5,6.05,24.1,18.2,3,4.3,Moderate Debt
+USR-06467,34,Female,Student,Night Owl,91,TikTok / Reels,100,0,33,72,67.4,4.29,19.8,18.7,5,9.0,Severe Sleep Debt
+USR-06500,44,Female,Remote Tech,Morning Lark,42,Instagram / Reddit,47,1,0,36,25.3,8.48,19.9,17.9,0,1.0,Optimal Recovery
+USR-06548,32,Female,Freelance / Creative,Night Owl,36,Messaging / Chat,15,0,59,67,41.0,5.47,24.9,17.4,4,5.2,Moderate Debt
+USR-06570,30,Male,Corporate 9-to-5,Intermediate,34,Instagram / Reddit,67,1,0,37,19.8,7.45,20.7,21.6,2,1.0,Mild Deficit
+USR-06595,42,Male,Remote Tech,Intermediate,30,News / Reading,55,1,176,42,36.0,7.96,22.1,15.5,0,1.0,Optimal Recovery
+USR-06604,45,Male,Healthcare / Shift Worker,Morning Lark,115,Instagram / Reddit,81,1,20,49,67.0,5.36,22.8,19.7,6,7.4,Moderate Debt
+USR-06606,21,Male,Remote Tech,Morning Lark,84,YouTube,74,1,0,36,49.3,6.93,24.3,20.8,2,3.2,Mild Deficit
+USR-06655,25,Female,Remote Tech,Intermediate,40,Instagram / Reddit,37,1,0,48,38.7,7.34,27.1,17.9,1,1.2,Mild Deficit
+USR-06660,27,Female,Remote Tech,Intermediate,3,Streaming (Netflix/Hulu),67,0,0,23,7.7,8.14,25.1,17.1,0,1.0,Optimal Recovery
+USR-06676,49,Male,Remote Tech,Intermediate,161,TikTok / Reels,50,1,45,55,98.5,3.5,20.4,22.1,7,10.0,Severe Sleep Debt
+USR-06687,29,Female,Corporate 9-to-5,Intermediate,138,TikTok / Reels,78,1,0,46,88.2,5.52,21.6,19.4,6,8.0,Moderate Debt
+USR-06688,28,Male,Remote Tech,Night Owl,51,TikTok / Reels,60,1,0,0,51.7,4.54,20.6,20.4,2,5.3,Moderate Debt
+USR-06725,36,Female,Corporate 9-to-5,Intermediate,29,Instagram / Reddit,84,1,89,24,24.7,7.81,23.3,18.3,1,1.0,Optimal Recovery
+USR-06771,21,Female,Corporate 9-to-5,Intermediate,99,YouTube,39,1,0,0,43.9,5.57,25.1,22.5,4,3.8,Moderate Debt
+USR-06804,31,Female,Remote Tech,Intermediate,46,Instagram / Reddit,91,1,0,28,19.5,8.87,22.9,17.9,1,1.0,Optimal Recovery
+USR-06847,30,Female,Corporate 9-to-5,Morning Lark,17,TikTok / Reels,70,0,38,10,26.6,8.97,20.3,20.6,0,1.0,Optimal Recovery
+USR-06860,37,Female,Corporate 9-to-5,Night Owl,177,YouTube,56,1,0,11,75.0,3.2,19.8,18.3,7,10.0,Severe Sleep Debt
+USR-06875,48,Female,Student,Night Owl,111,Instagram / Reddit,58,1,0,10,55.9,4.02,18.9,18.7,5,8.6,Severe Sleep Debt
+USR-06889,22,Female,Student,Night Owl,73,Instagram / Reddit,33,0,0,24,37.0,5.17,20.3,20.0,3,5.0,Moderate Debt
+USR-06892,52,Male,Remote Tech,Intermediate,60,Instagram / Reddit,74,0,20,30,49.7,6.01,23.5,21.9,3,3.8,Moderate Debt
+USR-06901,25,Male,Student,Intermediate,50,TikTok / Reels,53,1,44,41,35.1,6.79,21.1,18.2,2,2.7,Mild Deficit
+USR-06908,45,Female,Remote Tech,Intermediate,131,Instagram / Reddit,69,1,0,32,88.5,3.46,21.0,19.7,7,9.6,Severe Sleep Debt
+USR-06935,57,Female,Corporate 9-to-5,Intermediate,39,Instagram / Reddit,58,1,0,66,36.0,6.49,21.5,26.2,1,2.9,Moderate Debt
+USR-06936,31,Female,Corporate 9-to-5,Intermediate,49,Streaming (Netflix/Hulu),54,0,0,15,29.4,6.37,21.7,19.3,3,3.0,Moderate Debt
+USR-06941,45,Male,Healthcare / Shift Worker,Intermediate,136,Instagram / Reddit,63,0,85,30,82.3,3.2,17.5,16.1,5,10.0,Severe Sleep Debt
+USR-06971,24,Female,Freelance / Creative,Morning Lark,79,YouTube,70,0,250,69,64.4,7.22,19.3,9.7,3,4.2,Mild Deficit
+USR-07000,37,Male,Student,Intermediate,96,Instagram / Reddit,25,1,0,19,44.3,5.51,23.9,14.6,6,5.2,Moderate Debt
+USR-07025,36,Male,Remote Tech,Morning Lark,87,Streaming (Netflix/Hulu),74,0,0,24,64.9,7.08,20.4,20.8,3,3.9,Mild Deficit
+USR-07031,38,Female,Freelance / Creative,Intermediate,55,News / Reading,100,0,0,2,30.0,6.46,19.1,21.9,2,3.5,Moderate Debt
+USR-07042,29,Female,Remote Tech,Morning Lark,85,YouTube,21,1,43,57,39.5,6.13,23.5,17.1,3,3.5,Moderate Debt
+USR-07048,18,Female,Remote Tech,Intermediate,162,YouTube,40,0,184,27,85.0,4.42,17.2,18.8,5,10.0,Severe Sleep Debt
+USR-07100,51,Female,Corporate 9-to-5,Intermediate,137,YouTube,24,0,85,67,65.9,4.7,19.6,20.8,6,7.6,Moderate Debt
+USR-07138,37,Female,Remote Tech,Intermediate,45,YouTube,69,1,0,28,31.6,6.12,25.4,21.2,3,3.0,Moderate Debt
+USR-07182,29,Female,Student,Night Owl,26,TikTok / Reels,42,0,38,69,23.1,5.79,24.7,16.0,3,2.4,Moderate Debt
+USR-07184,43,Male,Corporate 9-to-5,Morning Lark,79,Instagram / Reddit,39,0,20,33,45.2,7.26,22.4,14.7,3,2.8,Mild Deficit
+USR-07240,30,Female,Student,Morning Lark,49,Streaming (Netflix/Hulu),76,1,0,19,31.7,7.38,22.6,20.6,2,1.0,Mild Deficit
+USR-07248,49,Female,Student,Night Owl,172,YouTube,45,0,65,37,85.9,3.2,17.2,19.5,7,10.0,Severe Sleep Debt
+USR-07277,27,Male,Remote Tech,Night Owl,46,TikTok / Reels,61,1,199,13,43.1,5.36,16.1,14.2,4,7.0,Moderate Debt
+USR-07282,19,Male,Remote Tech,Intermediate,17,YouTube,83,1,0,0,31.4,7.33,22.5,20.6,1,1.2,Mild Deficit
+USR-07283,22,Female,Student,Intermediate,51,TikTok / Reels,42,1,0,23,31.1,7.68,22.7,19.5,1,1.0,Mild Deficit
+USR-07311,60,Female,Student,Morning Lark,155,YouTube,10,0,0,58,74.8,5.51,23.7,21.1,3,4.9,Moderate Debt
+USR-07367,32,Male,Corporate 9-to-5,Intermediate,77,Streaming (Netflix/Hulu),82,1,0,23,38.6,6.23,19.6,21.3,2,3.5,Moderate Debt
+USR-07369,24,Male,Corporate 9-to-5,Morning Lark,39,TikTok / Reels,69,1,0,34,37.0,7.21,21.5,17.6,2,2.2,Mild Deficit
+USR-07385,39,Male,Student,Intermediate,32,Streaming (Netflix/Hulu),82,1,0,31,29.6,7.42,22.3,23.3,1,1.0,Mild Deficit
+USR-07386,27,Female,Student,Night Owl,37,Instagram / Reddit,29,0,85,7,42.6,5.92,19.5,19.8,4,6.1,Moderate Debt
+USR-07417,27,Female,Remote Tech,Morning Lark,57,TikTok / Reels,41,1,46,34,44.8,8.16,27.0,18.3,2,1.0,Optimal Recovery
+USR-07426,28,Male,Corporate 9-to-5,Intermediate,84,Streaming (Netflix/Hulu),59,1,0,32,44.3,5.89,26.4,19.0,4,4.6,Moderate Debt
+USR-07452,30,Female,Remote Tech,Night Owl,15,TikTok / Reels,41,1,0,30,18.0,6.75,24.0,18.3,3,1.6,Mild Deficit
+USR-07512,65,Female,Student,Night Owl,114,News / Reading,35,0,0,28,42.4,4.06,23.9,18.2,5,7.2,Moderate Debt
+USR-07529,37,Female,Corporate 9-to-5,Intermediate,58,TikTok / Reels,82,0,117,0,56.6,7.03,14.7,19.3,2,4.1,Mild Deficit
+USR-07567,54,Female,Remote Tech,Intermediate,51,Streaming (Netflix/Hulu),20,0,0,50,33.2,7.76,22.1,16.3,2,1.0,Optimal Recovery
+USR-07579,54,Male,Corporate 9-to-5,Morning Lark,54,YouTube,51,0,153,46,39.8,7.94,17.5,18.4,1,1.1,Optimal Recovery
+USR-07624,39,Female,Freelance / Creative,Intermediate,51,Instagram / Reddit,56,1,0,27,27.8,5.17,21.1,17.5,2,3.8,Moderate Debt
+USR-07635,38,Female,Corporate 9-to-5,Morning Lark,119,Instagram / Reddit,57,0,0,1,74.0,6.9,17.7,18.1,3,5.6,Mild Deficit
+USR-07643,30,Male,Corporate 9-to-5,Intermediate,11,Instagram / Reddit,53,0,0,34,34.4,7.84,25.9,15.7,0,1.0,Optimal Recovery
+USR-07680,19,Female,Student,Morning Lark,90,Instagram / Reddit,59,1,0,4,58.8,7.08,19.5,17.4,2,3.4,Mild Deficit
+USR-07715,20,Female,Remote Tech,Night Owl,91,Instagram / Reddit,50,1,0,58,50.8,4.99,23.8,18.3,5,6.4,Moderate Debt
+USR-07720,63,Male,Corporate 9-to-5,Intermediate,90,Streaming (Netflix/Hulu),62,0,68,22,49.8,6.34,22.6,20.7,3,4.1,Moderate Debt
+USR-07729,56,Female,Freelance / Creative,Intermediate,40,Streaming (Netflix/Hulu),60,1,0,27,34.3,6.17,24.5,22.3,2,1.8,Moderate Debt
+USR-07741,36,Female,Corporate 9-to-5,Night Owl,18,YouTube,19,0,0,43,20.8,6.27,22.0,17.8,2,3.1,Moderate Debt
+USR-07743,41,Female,Corporate 9-to-5,Intermediate,79,YouTube,45,1,0,44,48.0,6.71,26.6,20.8,3,2.6,Moderate Debt
+USR-07753,22,Female,Remote Tech,Intermediate,89,TikTok / Reels,43,0,0,48,59.1,6.12,24.7,17.2,4,4.7,Moderate Debt
+USR-07829,34,Male,Freelance / Creative,Intermediate,111,News / Reading,88,0,82,48,53.0,5.02,19.7,17.9,3,7.3,Moderate Debt
+USR-07850,18,Female,Corporate 9-to-5,Intermediate,105,Instagram / Reddit,49,0,56,63,58.1,5.08,18.5,17.7,4,7.7,Moderate Debt
+USR-07856,30,Non-Binary,Corporate 9-to-5,Night Owl,41,Streaming (Netflix/Hulu),49,1,0,44,24.7,5.5,19.8,19.1,3,2.9,Moderate Debt
+USR-07953,36,Female,Corporate 9-to-5,Morning Lark,17,TikTok / Reels,16,0,0,47,19.0,8.95,20.9,20.7,0,1.0,Optimal Recovery
+USR-07955,52,Female,Remote Tech,Morning Lark,50,Streaming (Netflix/Hulu),73,1,116,48,32.6,7.56,19.7,18.4,0,1.4,Mild Deficit
+USR-08031,28,Male,Remote Tech,Night Owl,5,TikTok / Reels,55,0,0,51,18.3,6.68,24.0,21.3,3,1.6,Moderate Debt
+USR-08036,21,Male,Remote Tech,Night Owl,63,TikTok / Reels,41,1,35,11,48.5,4.48,18.5,16.7,4,6.7,Moderate Debt
+USR-08063,57,Male,Student,Intermediate,40,Instagram / Reddit,36,1,0,61,22.6,7.5,21.4,18.6,1,1.0,Mild Deficit
+USR-08068,28,Male,Freelance / Creative,Morning Lark,75,TikTok / Reels,69,1,62,24,42.8,5.87,21.8,17.1,4,4.3,Moderate Debt
+USR-08074,39,Male,Corporate 9-to-5,Morning Lark,63,News / Reading,86,1,0,28,28.4,7.81,28.0,19.5,1,1.0,Optimal Recovery
+USR-08093,35,Male,Remote Tech,Intermediate,69,Streaming (Netflix/Hulu),50,0,0,6,37.4,6.98,24.7,20.3,3,1.4,Mild Deficit
+USR-08096,53,Female,Corporate 9-to-5,Intermediate,36,Streaming (Netflix/Hulu),19,0,0,19,23.8,6.48,22.4,23.5,3,2.4,Moderate Debt
+USR-08151,33,Female,Remote Tech,Intermediate,82,YouTube,50,0,0,47,42.1,5.3,22.8,19.6,3,4.7,Moderate Debt
+USR-08168,39,Male,Corporate 9-to-5,Intermediate,68,TikTok / Reels,45,0,0,12,63.6,6.28,20.8,23.0,5,5.2,Moderate Debt
+USR-08202,29,Female,Remote Tech,Morning Lark,67,Instagram / Reddit,43,0,0,44,39.6,7.48,24.1,19.7,1,1.1,Mild Deficit
+USR-08205,38,Male,Remote Tech,Morning Lark,33,Instagram / Reddit,45,0,68,3,32.4,8.18,17.7,16.3,0,1.0,Optimal Recovery
+USR-08210,23,Female,Student,Night Owl,49,YouTube,65,1,0,0,38.3,4.45,18.7,24.0,4,6.1,Moderate Debt
+USR-08219,27,Female,Corporate 9-to-5,Morning Lark,39,Instagram / Reddit,74,1,81,18,29.9,8.9,19.5,19.5,0,1.0,Optimal Recovery
+USR-08225,28,Male,Remote Tech,Morning Lark,47,Instagram / Reddit,66,1,0,57,47.1,8.23,24.6,18.1,2,1.0,Optimal Recovery
+USR-08227,28,Female,Remote Tech,Morning Lark,108,YouTube,62,0,0,21,65.3,5.69,19.2,18.4,4,7.1,Moderate Debt
+USR-08271,28,Male,Corporate 9-to-5,Intermediate,10,Instagram / Reddit,63,0,89,38,26.0,6.47,22.0,22.9,2,3.1,Moderate Debt
+USR-08319,49,Male,Corporate 9-to-5,Intermediate,27,TikTok / Reels,82,1,0,42,20.4,7.92,23.7,19.3,2,1.0,Optimal Recovery
+USR-08334,30,Male,Freelance / Creative,Intermediate,41,Instagram / Reddit,84,1,0,38,36.8,6.81,23.8,20.4,3,2.2,Mild Deficit
+USR-08374,42,Male,Remote Tech,Intermediate,44,YouTube,58,0,0,26,31.0,7.18,21.7,22.7,3,1.5,Mild Deficit
+USR-08378,25,Female,Healthcare / Shift Worker,Morning Lark,120,YouTube,41,0,58,17,66.2,4.18,20.0,16.4,6,9.3,Severe Sleep Debt
+USR-08388,28,Male,Remote Tech,Intermediate,34,TikTok / Reels,53,1,0,28,35.6,7.9,23.0,17.5,1,1.0,Optimal Recovery
+USR-08399,49,Male,Freelance / Creative,Night Owl,71,Streaming (Netflix/Hulu),50,0,0,34,38.3,4.71,18.1,19.8,4,6.1,Moderate Debt
